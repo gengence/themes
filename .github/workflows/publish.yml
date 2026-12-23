@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:
-      name: marketplace
+      name: production
       url: https://marketplace.visualstudio.com/items?itemName=gengence.gi-themes
     permissions:
       contents: read
