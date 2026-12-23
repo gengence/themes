@@ -1,15 +1,11 @@
 {
   "name": "themes",
-  "module": "index.ts",
-  "type": "module",
   "private": true,
-  "devDependencies": {
-    "@types/bun": "latest",
-    "@vscode/vsce": "^3.3.1",
-    "generator-code": "^1.11.8",
-    "yo": "^5.1.0"
+  "scripts": {
+    "package": "mkdir -p dist && cd extension && vsce package --no-dependencies --out ../dist",
+    "publish": "cd extension && vsce publish --no-dependencies"
   },
-  "peerDependencies": {
-    "typescript": "^5"
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
   }
 }

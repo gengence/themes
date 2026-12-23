@@ -2,7 +2,7 @@
   "name": "gi-themes",
   "displayName": "G.I. Themes",
   "description": "G.I. Themes for Visual Studio Code.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "publisher": "gengence",
   "license": "MIT",
   "icon": "logo.png",
@@ -31,7 +31,7 @@
     "dark",
     "reaper",
     "seraph",
-    "clown",
+    "mmilner",
     "gengence",
     "general intelligence"
   ],
@@ -40,12 +40,17 @@
       {
         "label": "G.I. Reaper",
         "uiTheme": "vs-dark",
-        "path": "./themes/gi-reaper.json"
+        "path": "./themes/reaper.json"
       },
       {
         "label": "G.I. Seraph",
         "uiTheme": "vs",
-        "path": "./themes/gi-seraph.json"
+        "path": "./themes/seraph.json"
+      },
+      {
+        "label": "G.I. MMilner",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mmilner.json"
       }
     ]
   }

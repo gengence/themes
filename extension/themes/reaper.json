@@ -1,5 +1,7 @@
 {
+  "$schema": "vscode://schemas/color-theme",
   "name": "G.I. Reaper",
+  "type": "dark",
   "colors": {
     "focusBorder": "#475b7a",
     "foreground": "#adbac7",
@@ -132,8 +134,8 @@
     "editorInlayHint.foreground": "#768390",
     "editorInlayHint.typeBackground": "#76839033",
     "editorInlayHint.typeForeground": "#768390",
-    "editorInlayHint.paramBackground": "#76839033",
-    "editorInlayHint.paramForeground": "#768390",
+    "editorInlayHint.parameterBackground": "#76839033",
+    "editorInlayHint.parameterForeground": "#768390",
     "editorGutter.modifiedBackground": "#ae7c1466",
     "editorGutter.addedBackground": "#46954a66",
     "editorGutter.deletedBackground": "#e5534b66",
@@ -199,18 +201,7 @@
     "symbolIcon.typeParameterForeground": "#6cb6ff",
     "symbolIcon.unitForeground": "#539bf5",
     "symbolIcon.variableForeground": "#e0823d",
-    "symbolIcon.constantForeground": [
-      "#b4f1b4",
-      "#8ddb8c",
-      "#6bc46d",
-      "#57ab5a",
-      "#46954a",
-      "#347d39",
-      "#2b6a30",
-      "#245829",
-      "#1b4721",
-      "#113417"
-    ],
+    "symbolIcon.constantForeground": "#6bc46d",
     "terminal.foreground": "#adbac7",
     "terminal.ansiBlack": "#16191e",
     "terminal.ansiRed": "#c44f56",
@@ -251,8 +242,8 @@
     "peekViewResult.background": "#1a1d22",
     "settings.headerForeground": "#adbac7",
     "settings.modifiedItemIndicator": "#ae7c1466",
-    "welcomePage.buttonBackground": "#373e47",
-    "welcomePage.buttonHoverBackground": "#444c56"
+    "welcomePage.tileBackground": "#373e47",
+    "welcomePage.tileHoverBackground": "#444c56"
   },
   "semanticHighlighting": true,
   "tokenColors": [
@@ -645,12 +636,6 @@
       ],
       "settings": {
         "foreground": "#96d0ff"
-      }
-    },
-    {
-      "scope": "terminal.ansiRed",
-      "settings": {
-        "foreground": "#c44f56"
       }
     }
   ]

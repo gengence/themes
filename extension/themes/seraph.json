@@ -1,5 +1,7 @@
 {
+  "$schema": "vscode://schemas/color-theme",
   "name": "G.I. Seraph",
+  "type": "light",
   "colors": {
     "focusBorder": "#d4af37",
     "foreground": "#1f2328",
@@ -132,8 +134,8 @@
     "editorInlayHint.foreground": "#656d76",
     "editorInlayHint.typeBackground": "#afb8c133",
     "editorInlayHint.typeForeground": "#656d76",
-    "editorInlayHint.paramBackground": "#afb8c133",
-    "editorInlayHint.paramForeground": "#656d76",
+    "editorInlayHint.parameterBackground": "#afb8c133",
+    "editorInlayHint.parameterForeground": "#656d76",
     "editorGutter.modifiedBackground": "#d4a72c66",
     "editorGutter.addedBackground": "#4ac26b66",
     "editorGutter.deletedBackground": "#ff818266",
@@ -236,8 +238,8 @@
     "editor.focusedStackFrameHighlightBackground": "#4ac26b66",
     "settings.headerForeground": "#1f2328",
     "settings.modifiedItemIndicator": "#d4a72c66",
-    "welcomePage.buttonBackground": "#fffff8",
-    "welcomePage.buttonHoverBackground": "#ffd70033"
+    "welcomePage.tileBackground": "#fffff8",
+    "welcomePage.tileHoverBackground": "#ffd70033"
   },
   "semanticHighlighting": true,
   "tokenColors": [
